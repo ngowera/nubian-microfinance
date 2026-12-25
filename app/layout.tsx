@@ -9,9 +9,9 @@ import "./nubian-calculator.css";
 const basePath = process.env.NEXT_PUBLIC_BASE_PATH || "";
 
 export const metadata: Metadata = {
-  title: "Your Microfinance Company | Back your next big move",
+  title: "Nyenyezi Microfinance Company | Back your next big move",
   description:
-    "Practical loan options and appointment-based support for entrepreneurs.",
+    "Nyenyezi Microfinance Company offers practical loan options and appointment-based support for entrepreneurs across Malawi.",
   other: {
     "codex-preview": "development",
   },

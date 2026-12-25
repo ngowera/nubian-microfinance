@@ -15,8 +15,9 @@ import {
 } from "lucide-react";
 import { asset } from "@/lib/site";
 
-const companyName = "Your Microfinance Company";
-const contactNumbers = ["0999xxxxxxxx", "088xxxxxxx"];
+const companyName = "Nyenyezi Microfinance Company";
+const brandName = "Nyenyezi";
+const contactNumbers = ["0981954171", "0882549277"];
 const demoNotice =
   "This is a demo form and does not send requests. Add a working WhatsApp number before publishing.";
 const minimumLoanAmount = 100000;
@@ -87,10 +88,10 @@ export default function Home() {
     <main className="nubian-site" id="top">
       <header className="nubian-nav">
         <a className="nubian-brand" href="#top">
-          <span className="nubian-mark">M</span>
+          <span className="nubian-mark">N</span>
           <span>
-            {companyName}
-            <small>MICROFINANCE</small>
+            {brandName}
+            <small>MICROFINANCE COMPANY</small>
           </span>
         </a>
         <nav>
@@ -448,7 +449,9 @@ export default function Home() {
               <div>
                 <strong>Contact us</strong>
                 {contactNumbers.map((number) => (
-                  <span key={number}>{number}</span>
+                  <a key={number} href={`tel:${number}`}>
+                    {number}
+                  </a>
                 ))}
               </div>
             </div>
@@ -560,7 +563,9 @@ export default function Home() {
             <div>
               <strong>Contact us</strong>
               {contactNumbers.map((number) => (
-                <span key={number}>{number}</span>
+                <a key={number} href={`tel:${number}`}>
+                  {number}
+                </a>
               ))}
             </div>
           </div>
@@ -627,10 +632,10 @@ export default function Home() {
       <footer className="nubian-footer" id="contact">
         <div>
           <div className="nubian-footer-brand">
-            <span className="nubian-mark">M</span>
+            <span className="nubian-mark">N</span>
             <span>
-              {companyName}
-              <small>MICROFINANCE</small>
+              {brandName}
+              <small>MICROFINANCE COMPANY</small>
             </span>
           </div>
           <p>
@@ -644,7 +649,9 @@ export default function Home() {
         <div>
           <h3>Contact</h3>
           {contactNumbers.map((number) => (
-            <p key={number}>{number}</p>
+            <a key={number} href={`tel:${number}`}>
+              {number}
+            </a>
           ))}
         </div>
       </footer>
