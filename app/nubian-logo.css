@@ -1,0 +1,26 @@
+img.nubian-brand-logo {
+  width: 56px;
+  height: 56px;
+  object-fit: contain;
+  background: transparent;
+  border-radius: 0;
+  padding: 0;
+}
+
+.nubian-footer {
+  grid-template-columns: 1.4fr 1fr 1fr 1fr;
+}
+
+.nubian-footer-placeholder {
+  display: block;
+  margin: 12px 0;
+  color: #cbd9ed;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+@media (max-width: 800px) {
+  .nubian-footer {
+    grid-template-columns: 1fr;
+  }
+}

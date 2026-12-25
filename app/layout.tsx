@@ -5,6 +5,7 @@ import "./loan-calculator.css";
 import "./nubian-brand.css";
 import "./loan-application.css";
 import "./nubian-calculator.css";
+import "./nubian-logo.css";
 
 const basePath = process.env.NEXT_PUBLIC_BASE_PATH || "";
 
@@ -16,8 +17,8 @@ export const metadata: Metadata = {
     "codex-preview": "development",
   },
   icons: {
-    icon: `${basePath}/favicon.svg`,
-    shortcut: `${basePath}/favicon.svg`,
+    icon: `${basePath}/images/nyenyezi-logo.png`,
+    shortcut: `${basePath}/images/nyenyezi-logo.png`,
   },
 };
 

@@ -88,7 +88,11 @@ export default function Home() {
     <main className="nubian-site" id="top">
       <header className="nubian-nav">
         <a className="nubian-brand" href="#top">
-          <span className="nubian-mark">N</span>
+          <img
+            className="nubian-brand-logo"
+            src={asset("/images/nyenyezi-logo.png")}
+            alt="Nyenyezi Microfinance Company"
+          />
           <span>
             {brandName}
             <small>MICROFINANCE COMPANY</small>
@@ -538,7 +542,7 @@ export default function Home() {
             />
           </label>
           <button className="nubian-button" type="submit">
-            Test loan request <ArrowRight size={18} />
+            Preview loan request <ArrowRight size={18} />
           </button>
           {applicationSent && (
             <p className="nubian-demo-notice" role="status">
@@ -632,7 +636,11 @@ export default function Home() {
       <footer className="nubian-footer" id="contact">
         <div>
           <div className="nubian-footer-brand">
-            <span className="nubian-mark">N</span>
+            <img
+              className="nubian-brand-logo"
+              src={asset("/images/nyenyezi-logo.png")}
+              alt="Nyenyezi Microfinance Company"
+            />
             <span>
               {brandName}
               <small>MICROFINANCE COMPANY</small>
@@ -653,6 +661,12 @@ export default function Home() {
               {number}
             </a>
           ))}
+        </div>
+        <div>
+          <h3>Information</h3>
+          <span className="nubian-footer-placeholder">Terms</span>
+          <span className="nubian-footer-placeholder">Privacy Policy</span>
+          <span className="nubian-footer-placeholder">Pro-corporate</span>
         </div>
       </footer>
       <div className="nubian-copyright">
