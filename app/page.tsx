@@ -15,8 +15,7 @@ import {
 } from "lucide-react";
 import { asset } from "@/lib/site";
 
-const companyName = "Nyenyezi Microfinance Company";
-const brandName = "Nyenyezi";
+const companyName = "Nyenyezi Fund";
 const contactNumbers = ["0981954171", "0882549277"];
 const demoNotice =
   "This is a demo form and does not send requests. Add a working WhatsApp number before publishing.";
@@ -91,12 +90,9 @@ export default function Home() {
           <img
             className="nubian-brand-logo"
             src={asset("/images/nyenyezi-logo.png")}
-            alt="Nyenyezi Microfinance Company"
+            alt="Nyenyezi Fund"
           />
-          <span>
-            {brandName}
-            <small>MICROFINANCE COMPANY</small>
-          </span>
+          <span>{companyName}</span>
         </a>
         <nav>
           <a href="#loans">Loans</a>
@@ -639,12 +635,9 @@ export default function Home() {
             <img
               className="nubian-brand-logo"
               src={asset("/images/nyenyezi-logo.png")}
-              alt="Nyenyezi Microfinance Company"
+              alt="Nyenyezi Fund"
             />
-            <span>
-              {brandName}
-              <small>MICROFINANCE COMPANY</small>
-            </span>
+            <span>{companyName}</span>
           </div>
           <p>
             Helping entrepreneurs turn possibility into progress.
